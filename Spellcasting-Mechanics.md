@@ -1,0 +1,1 @@
+The first step to learning Magick is to obtain a wand and a spell. The only way to currently get a wand or a spell is through commands, though this will change in the future.
